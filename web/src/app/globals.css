@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background-light: #F3F4F6;
+  --background-dark: #0A0A0A;
+  --surface-light: #FFFFFF;
+  --surface-dark: #171717;
+  --primary: #FBBF24;
+  --secondary: #9333EA;
+  --foreground-light: #111827;
+  --foreground-dark: #F3F4F6;
+}
+
+@theme inline {
+  --color-background: var(--background-dark);
+  --color-foreground: var(--foreground-dark);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-surface: var(--surface-dark);
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--background-dark);
+  color: var(--foreground-dark);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Light mode */
+.light body {
+  background: var(--background-light);
+  color: var(--foreground-light);
+}
+
+/* Brutalist custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-left: 2px solid #333;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FBBF24;
+  border: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F59E0B;
+}
+
+/* Light mode scrollbar */
+.light ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-left: 2px solid black;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #000;
+  border: 2px solid #fff;
+}
+
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Brutalist shadows */
+.shadow-brutal {
+  box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.shadow-brutal-dark {
+  box-shadow: 5px 5px 0px 0px rgba(251, 191, 36, 1);
+}
+
+.shadow-brutal-hover {
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.shadow-brutal-hover-dark {
+  box-shadow: 2px 2px 0px 0px rgba(251, 191, 36, 1);
+}
+
+/* Brutalist drop shadow for hero text */
+.drop-shadow-brutal {
+  filter: drop-shadow(4px 4px 0px rgba(251, 191, 36, 1));
+}
+
+.drop-shadow-brutal-purple {
+  filter: drop-shadow(4px 4px 0px #9333EA);
+}
